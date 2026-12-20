@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @S3zR
+/src/backend/database.py      @S3zR
+/src/backend/routers/auth.py  @S3zR
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @S3zR
